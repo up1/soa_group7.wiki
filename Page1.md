@@ -1,4 +1,6 @@
-#Welcome to page1
+#page1
+
+##Welcome to Page1
 
 [Back to Home](https://github.com/up1/soa_group7/wiki)
 
