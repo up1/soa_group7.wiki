@@ -7,7 +7,7 @@
     * Supanut Suantawee
 * [[Project Overview]]
 * [[Setup Java]]
-* [[Setup Maven]]
+* [[Setup Apache Maven]]
 * [[First service with Spring boot]]
     * [[File structure|File-structure-of-Spring-boot]]
 * [[Assignment List]]
