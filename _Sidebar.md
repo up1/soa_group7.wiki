@@ -4,6 +4,6 @@
 * [[Setup Java]]
 * [[Setup Maven]]
 * [[First service with Spring boot]]
-    * [[File structure of Spring boot]]
+    * [[File structure|File-structure-of-Spring-boot]]
 * [[Assignment List]]
 * [[Markdown Sample]]
