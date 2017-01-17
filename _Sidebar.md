@@ -1,6 +1,6 @@
 # Table of contents
 * [Home](https://github.com/up1/soa_group7/wiki)
-* Member List
+* Member
     * Jiravat Boonkumnerd
     * [[Chaniwat Seangchai]]
     * Pichai Sivawat
