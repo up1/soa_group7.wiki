@@ -16,10 +16,10 @@
         ```
         ตัวอย่าง
 
-        [[images/Setup-Maven/setx_maven_home.png]]
+        [[images/Setup-Apache-Maven/setx_maven_home.png]]
 
-        [[images/Setup-Maven/setx_maven_path.png]]
+        [[images/Setup-Apache-Maven/setx_maven_path.png]]
 
 4. ทำการรันคำสั่ง `mvn -version` ใน CMD เพื่อทดสอบการทำงาน
 
-    [[images/Setup-Maven/mvn_version.png]]
+    [[images/Setup-Apache-Maven/mvn_version.png]]
