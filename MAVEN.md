@@ -1,2 +1,2 @@
 set MAVEN_HOME=D:\soa\apache-maven
-set PAtH=.;
+set PAtH=.;%MAVEN_HOME%\bin;%PATH%
