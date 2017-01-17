@@ -2,7 +2,7 @@
 * [Home](https://github.com/up1/soa_group7/wiki)
 * Member
     * Jiravat Boonkumnerd
-    * [[Chaniwat Seangchai]]
+    * Chaniwat Seangchai
     * Pichai Sivawat
     * Supanut Suantawee
 * [[Project Overview]]
