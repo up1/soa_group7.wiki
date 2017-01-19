@@ -1,8 +1,8 @@
 สำหรับใส่คำอธิบาย
 
 ==========
-
 ### ขั้นตอนการติดตั้ง Apache Maven
+* Windows
 1. ทำการดาวน์โหลด [Apache Maven](https://maven.apache.org/download.cgi) (เลือก Binary zip archive)
 
 2. Extract file ไปยังไดรฟ์ C: (หรือไปยังพื้นที่ที่ต้องการจัดเก็บ)
@@ -23,3 +23,10 @@
 4. ทำการรันคำสั่ง `mvn -version` ใน CMD เพื่อทดสอบการทำงาน
 
     [[images/Setup-Apache-Maven/mvn_version.png]]
+
+* macOS
+    ```sh
+    $brew install maven
+    ```
+
+    ![win](http://m.memegen.com/trs0z6.jpg)
