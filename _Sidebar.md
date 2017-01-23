@@ -1,10 +1,10 @@
 # Table of contents
 * [Home](https://github.com/up1/soa_group7/wiki)
 * Member
-    * Jiravat Boonkumnerd
-    * Chaniwat Seangchai
-    * Pichai Sivawat
-    * Supanut Suantawee
+    * [Jiravat Boonkumnerd](https://github.com/ntsd)
+    * [Chaniwat Seangchai](https://github.com/chaniwat)
+    * [Pichai Sivawat](https://github.com/PhompAng)
+    * [Supanut Suantawee](https://github.com/EndIess)
 * [[Project Overview]]
 * [[Setup Java]]
 * [[Setup Apache Maven]]
