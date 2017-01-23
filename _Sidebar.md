@@ -8,7 +8,7 @@
 * [[Project Overview]]
 * [[Setup Java]]
 * [[Setup Apache Maven]]
+    * [[File structure|File-structure-of-Maven-Project]]
 * [[First service with Spring boot]]
-    * [[File structure|File-structure-of-Spring-boot]]
 * [[Assignment List]]
 * [[Markdown Sample]]
