@@ -1,11 +1,10 @@
-System : Worktagram
+#Shenzhentagram
+Shenzhentagram is an Instagram-like application that you can share your photos or videos. Follow your friends to see their moment, and interact with other people around the universe!
 
-Feature : 
+##Feature
 - Post Picture or Video
-- Post Video
-- Comment
-- like picture
-- Follow Users
-- Login
-- Register
-- Search Users
+- Comment and Like on post
+- Follow other Users
+- Login and Register with email and password
+- Search and View profile
+- Receive notification when get like or comment
