@@ -33,3 +33,5 @@ Shenzhentagram is an Instagram-like application that you can share your photos o
     - Make a reaction on post
 - Notification
     - Manage user notify message (unread/read)
+
+##UI
