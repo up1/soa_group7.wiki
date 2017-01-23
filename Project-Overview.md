@@ -43,7 +43,7 @@ Shenzhentagram is an Instagram-like application that you can share your photos o
 
 UI based on [Instagram](https://www.instagram.com/)
 
-[[images/Project-Overview/prototype1.png]][[images/Project-Overview/instagram1.png]]
+[[images/Project-Overview/instagram1.png]]
 
-[[images/Project-Overview/prototype1.png]][[images/Project-Overview/instagram2.png]]
+[[images/Project-Overview/instagram2.png]]
 
