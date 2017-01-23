@@ -16,6 +16,7 @@ Shenzhentagram is an Instagram-like application that you can share your photos o
     - Register new User
 - Follower
     - Manage user follow and follower
+    - Follow to user (subscribe)
 - Image
     - Manage image storage
     - Access/Upload/Remove
@@ -23,9 +24,11 @@ Shenzhentagram is an Instagram-like application that you can share your photos o
     - Manage video storage
     - Access/Upload/Remove
 - Post
+    - Manage user posts
+    - Get user posts
     - Post a new image or video with message
 - Comment
-    - Comment a post
+    - Comment to post
 - Reaction
     - Make a reaction on post
 - Notification
