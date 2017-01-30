@@ -5,11 +5,11 @@
     * [Chaniwat Seangchai](https://github.com/chaniwat)
     * [Pichai Sivawat](https://github.com/PhompAng)
     * [Supanut Suantawee](https://github.com/EndIess)
+* [[Assignment List]]
 * [[Project Overview]]
 * [[Setup Java]]
 * [[Setup Apache Maven]]
     * [[File structure|File-structure-of-Maven-Project]]
 * [[First service with Spring boot]]
-* [[Assignment List]]
-* [[Markdown Sample]]
 * [[Run User service]]
+* [[Markdown Sample]]
