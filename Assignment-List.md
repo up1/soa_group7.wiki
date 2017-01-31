@@ -8,4 +8,8 @@
 
 ### Week 3 - 24/01/2017
 - [[Run User service]] :heavy_check_mark: **Complete**
+
+### Week 4 - 24/01/2017
+- [[Install Golang & silk]]
+note: [silktest](https://github.com/matryer/silk)
  
