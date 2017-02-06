@@ -1,4 +1,15 @@
-## Golang
+## การใช้งาน Golang
+- Windows
+
+1. ดาวน์โหลด Golang ที่ https://golang.org/dl/
+
+2. การใช้งาน Golang จะต้องทำการตั้งค่า working space ก่อนการใช้งานทุกครั้ง<br>
+ให้ทำการเปิด CMD และตั้งค่าด้วยทำสั่ง `set GOPATH=<Path to working space>`<br>
+หรือทำการเพิ่ม Variable ใหม่ลงใน Environment Variables เพื่อตั้งเป็นค่าเริ่มต้นในการใช้งาน<br>
+(กำหนดชื่อเป็น GOPATH ส่วน Value คือที่อยู่ไปยัง Working directory ที่ต้องการ)
+
+    Working space คือพื้นที่ที่จะให้ Golang นั่นทำงาน เช่น การรันโค้ด เป็นต้น
+
 - macOS
 
 1. Install golang `$brew install go `
