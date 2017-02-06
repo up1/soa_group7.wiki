@@ -17,3 +17,9 @@ export PATH=$PATH:$GOROOT/bin:$GOPATH/bin
 ## Silk Installation
 
 1. `$go get github.com/matryer/silk`
+
+## Silk Usage
+
+1. Change directory to working space
+2. Run test by entering `silk -silk.url=http://localhost:9001/ YOUR_TEST_FILENAME.silk.md`
+![Imgur](http://i.imgur.com/rDe2vyN.png)
