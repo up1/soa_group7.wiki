@@ -9,6 +9,9 @@
 ### Week 3 - 24/01/2017
 - [[Run User service]] :heavy_check_mark: **Complete**
 
-### Week 4 - 24/01/2017
+### Week 4 - 31/01/2017
 - [[Install Golang & silk]] :heavy_check_mark: **Complete**
+
+### Week 5 - 7/02/2017
+- Presentation: Design service & service blueprint
  
