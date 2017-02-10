@@ -14,4 +14,8 @@
 
 ### Week 5 - 7/02/2017
 - Presentation: Design service & service blueprint
- 
+    - Requirement
+    - State transition
+    - Resource
+    - Media types
+    - Service Design Blueprint
