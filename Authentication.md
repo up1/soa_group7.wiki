@@ -45,7 +45,7 @@ Login with `email` and `password`
 * `Status: 200`
 
 #### Header
-* `Content-Type: "application/json"`
+* `Content-Type: "application/json;charset=UTF-8"`
 
 #### Body
 ```json
