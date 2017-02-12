@@ -1,162 +1,209 @@
-# Follow API
-## `GET users/self/follows`
-
+## Get following
 Get the list of users this user follows.
+
+### `GET users/self/follows`
+
+#### Header
 * `Accept`: `"application/json"`
+
+#### Query Parameters
 * `?access_token=ACCESS_TOKEN`
 
-===
-### Example response
+### Response
 * `Status: 200`
+
+#### Header
 * `Content-Type: "application/json;charset=UTF-8"`
+
+#### Body
 ```json
 {
-    "data": [
-    {
-        "id": 2,
-        "full_name": "aaa bbb",
-        "profile_picture": "",
-        "display_name": "test"
-    },
-    {
-        "id": 3,
-        "full_name": "aaa ccc",
-        "profile_picture": "",
-        "display_name": "aaac"
-    }]
+    "users": [
+        {
+            "id": 1,
+            "profile_picture": "path/to/picture",
+            "display_name": "mynickname"
+        },
+        {
+            "id": 2,
+            "profile_picture": "path/to/picture",
+            "display_name": "mynickname"
+        }
+    ]
 }
 ```
 
-## `GET users/self/followed_by`
+---
 
+## Get follower
 Get the list of users this user is followed by.
+
+### `GET users/self/followed_by`
+
+#### Header
 * `Accept`: `"application/json"`
+
+#### Query Parameters
 * `?access_token=ACCESS_TOKEN`
 
-===
-### Example response
+### Response
 * `Status: 200`
+
+#### Header
 * `Content-Type: "application/json;charset=UTF-8"`
+
+#### Body
 ```json
 {
-    "data": [
-    {
-        "id": 2,
-        "full_name": "aaa bbb",
-        "profile_picture": "",
-        "display_name": "test"
-    },
-    {
-        "id": 3,
-        "full_name": "aaa ccc",
-        "profile_picture": "",
-        "display_name": "aaac"
-    }]
+    "users": [
+        {
+            "id": 1,
+            "profile_picture": "path/to/picture",
+            "display_name": "mynickname"
+        },
+        {
+            "id": 2,
+            "profile_picture": "path/to/picture",
+            "display_name": "mynickname"
+        }
+    ]
 }
 ```
 
-## `GET users/{id}/follows`
+---
 
-Get the list of users this user follows.
+## Get following of user
+Get the list of users of {id} user follows.
+
+### `GET users/{id}/follows`
+
+#### Header
 * `Accept`: `"application/json"`
+
+#### Query Parameters
 * `?access_token=ACCESS_TOKEN`
 
-===
-### Example response
+### Response
 * `Status: 200`
+
+#### Header
 * `Content-Type: "application/json;charset=UTF-8"`
+
+#### Body
 ```json
 {
-    "data": [
-    {
-        "id": 2,
-        "full_name": "aaa bbb",
-        "profile_picture": "",
-        "display_name": "test"
-    },
-    {
-        "id": 3,
-        "full_name": "aaa ccc",
-        "profile_picture": "",
-        "display_name": "aaac"
-    }]
+    "users": [
+        {
+            "id": 1,
+            "profile_picture": "path/to/picture",
+            "display_name": "mynickname"
+        },
+        {
+            "id": 2,
+            "profile_picture": "path/to/picture",
+            "display_name": "mynickname"
+        }
+    ]
 }
 ```
 
-## `GET users/{id}/followed_by`
+---
 
-Get the list of users this user is followed by.
+## Get follower of user
+Get the list of users of {id} user is followed by.
+
+### `GET users/{id}/followed_by`
+
+#### Header
 * `Accept`: `"application/json"`
+
+#### Query Parameters
 * `?access_token=ACCESS_TOKEN`
 
-===
-### Example response
+### Response
 * `Status: 200`
+
+#### Header
 * `Content-Type: "application/json;charset=UTF-8"`
+
+#### Body
 ```json
 {
-    "data": [
-    {
-        "id": 2,
-        "full_name": "aaa bbb",
-        "profile_picture": "",
-        "display_name": "test"
-    },
-    {
-        "id": 3,
-        "full_name": "aaa ccc",
-        "profile_picture": "",
-        "display_name": "aaac"
-    }]
+    "users": [
+        {
+            "id": 1,
+            "profile_picture": "path/to/picture",
+            "display_name": "mynickname"
+        },
+        {
+            "id": 2,
+            "profile_picture": "path/to/picture",
+            "display_name": "mynickname"
+        }
+    ]
 }
 ```
 
-## `GET users/{id}/relationship`
+---
 
+## Get relationship
 Get information about a relationship to another user.
 
+### `GET users/{id}/relationship`
+
+#### Header
 * `Accept`: `"application/json"`
+
+#### Query Parameters
 * `?access_token=ACCESS_TOKEN`
 
-===
-### Example response
+### Response
 * `Status: 200`
+
+#### Header
 * `Content-Type: "application/json;charset=UTF-8"`
 
-`outgoing_status` Your relationship to the user. Can be 'follows', 'none'.
-
-`incoming_status` A user's relationship to you. Can be 'followed_by', 'none'.
-
+#### Body
 ```json
 {
-    "data": {
-        "outgoing_status": "none",
-        "incoming_status": "followed_by"
-    }
+    "outgoing_status": "none",
+    "incoming_status": "followed_by"
 }
 ```
+`outgoing_status` Your relationship to the user. Can be `followed` or `none`.<br>
+`incoming_status` A user's relationship to you. Can be `followed_by` or `none`.
 
-## `POST users/{id}/relationship`
+---
 
+## Modify relationship
 Modify the relationship between the current user and the target user.
 
+### `POST users/{id}/relationship`
+
+#### Header
 * `Accept`: `"application/json"`
 * `Content-Type`: `"application/json"`
+
+#### Query Parameters
 * `?access_token=ACCESS_TOKEN`
+
+#### Body
 ```json
 {
     "action": "follow"
 }
 ```
+`action` Action to modify the relationship between you and the target user. Can be `follow` or `unfollow`.
 
-===
-### Example response
+### Response
 * `Status: 200`
+
+#### Header
 * `Content-Type: "application/json;charset=UTF-8"`
+
+#### Body
 ```json
 {
-    "data": {
-        "outgoing_status": "follow"
-    }
+    "outgoing_status": "follow"
 }
 ```

@@ -22,7 +22,7 @@ Register a new user (include profile in body)
 ### Response
 * `Status: 201`
 
-===
+---
 
 ## Login (Request ACCESS_TOKEN)
 Login with `email` and `password`
