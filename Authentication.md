@@ -1,15 +1,15 @@
 # Authentication API
 
-## `POST auth/register`
+## Register user
+Register a new user (include profile in body)
 
-Register user
+### `POST /auth/register`
 
-### Header
+#### Header
 * `Content-Type`: `"application/json"`
 * `Accept`: `"application/json"`
 
-Include profile data in the body:
-
+#### Body
 ```json
 {
     "email": "oh.look@it.go",
@@ -21,18 +21,21 @@ Include profile data in the body:
 }
 ```
 
-===
-### Example response
+### Response
 * `Status: 201`
 
-## `POST auth`
+===
 
+## Login (Request ACCESS_TOKEN)
 Login with `email` and `password`
 
-### Header
+### `POST /auth`
+
+#### Header
 * `Content-Type`: `"application/json"`
 * `Accept`: `"application/json"`
 
+#### Body
 ```json
 {
     "email": "oh.look@it.go",
@@ -40,19 +43,26 @@ Login with `email` and `password`
 }
 ```
 
-===
-### Example response
+### Response
 * `Status: 200`
-* `Content-Type: "application/json;charset=UTF-8"`
+
+#### Header
+* `Content-Type: "application/json"`
+
+#### Body
 ```json
 {
     "access_token": "JWT_TOKEN",
     "user": {
         "id": 1,
-        "full_name": "test test",
-        "bio": "",
+        "full_name": "first last",
+        "bio": "my bio",
         "profile_picture": "path/to/picture",
-        "display_name": "test"
+        "display_name": "mynickname",
+        "counts": {
+            "follows": 420,
+            "followed_by": 3410
+        }
     }
 }
 ```
