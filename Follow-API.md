@@ -207,3 +207,4 @@ Modify the relationship between the current user and the target user.
     "outgoing_status": "follow"
 }
 ```
+`outgoing_status` Your relationship to the user. Can be `followed` or `none`.
