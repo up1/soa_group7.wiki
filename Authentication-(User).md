@@ -4,7 +4,7 @@
 
 Get information about the owner of the `access_token`.
 * `Accept`: `"application/json"`
-* `?access_tokem=ACCESS_TOKEN`
+* `?access_token=ACCESS_TOKEN`
 
 ===
 ### Example response
@@ -30,7 +30,7 @@ Get information about the owner of the `access_token`.
 
 Edit information about the owner of the `access_token`.
 * `Content-Type`: `"application/json"`
-* `?access_tokem=ACCESS_TOKEN`
+* `?access_token=ACCESS_TOKEN`
 
 ```json
 {
@@ -48,7 +48,7 @@ Edit information about the owner of the `access_token`.
 
 Get information about a user.
 * `Accept`: `"application/json"`
-* `?access_tokem=ACCESS_TOKEN`
+* `?access_token=ACCESS_TOKEN`
 
 ===
 ### Example response
@@ -74,7 +74,7 @@ Get information about a user.
 
 Get a list of users matching the query.
 * `Accept`: `"application/json"`
-* `?access_tokem=ACCESS_TOKEN`
+* `?access_token=ACCESS_TOKEN`
 * `?query=aaa`
 
 ===
