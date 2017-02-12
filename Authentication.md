@@ -4,6 +4,7 @@
 
 Register user
 
+### Header
 * `Content-Type`: `"application/json"`
 * `Accept`: `"application/json"`
 
@@ -28,6 +29,7 @@ Include profile data in the body:
 
 Login with `email` and `password`
 
+### Header
 * `Content-Type`: `"application/json"`
 * `Accept`: `"application/json"`
 
