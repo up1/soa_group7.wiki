@@ -30,7 +30,6 @@ Get information about the owner of the `access_token`.
 
 Edit information about the owner of the `access_token`.
 * `Content-Type`: `"application/json"`
-* `Accept`: `"application/json"`
 * `?access_tokem=ACCESS_TOKEN`
 
 ```json
