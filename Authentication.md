@@ -1,5 +1,3 @@
-# Authentication API
-
 ## Register user
 Register a new user (include profile in body)
 
