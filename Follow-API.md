@@ -3,7 +3,7 @@
 
 Get the list of users this user follows.
 * `Accept`: `"application/json"`
-* `?access_tokem=ACCESS_TOKEN`
+* `?access_token=ACCESS_TOKEN`
 
 ===
 ### Example response
@@ -31,7 +31,7 @@ Get the list of users this user follows.
 
 Get the list of users this user is followed by.
 * `Accept`: `"application/json"`
-* `?access_tokem=ACCESS_TOKEN`
+* `?access_token=ACCESS_TOKEN`
 
 ===
 ### Example response
@@ -59,7 +59,7 @@ Get the list of users this user is followed by.
 
 Get the list of users this user follows.
 * `Accept`: `"application/json"`
-* `?access_tokem=ACCESS_TOKEN`
+* `?access_token=ACCESS_TOKEN`
 
 ===
 ### Example response
@@ -87,7 +87,7 @@ Get the list of users this user follows.
 
 Get the list of users this user is followed by.
 * `Accept`: `"application/json"`
-* `?access_tokem=ACCESS_TOKEN`
+* `?access_token=ACCESS_TOKEN`
 
 ===
 ### Example response
@@ -116,7 +116,7 @@ Get the list of users this user is followed by.
 Get information about a relationship to another user.
 
 * `Accept`: `"application/json"`
-* `?access_tokem=ACCESS_TOKEN`
+* `?access_token=ACCESS_TOKEN`
 
 ===
 ### Example response
@@ -141,8 +141,8 @@ Get information about a relationship to another user.
 Modify the relationship between the current user and the target user.
 
 * `Accept`: `"application/json"`
-* `?access_tokem=ACCESS_TOKEN`
 * `Content-Type`: `"application/json"`
+* `?access_token=ACCESS_TOKEN`
 ```json
 {
     "action": "follow"
