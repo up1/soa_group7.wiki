@@ -5,7 +5,7 @@
 View post feed.
 * `Content-Type`: `"application/json"`
 * `Accept`: `"application/json"`
-* `?access_tokem=ACCESS_TOKEN`
+* `?access_token=ACCESS_TOKEN`
 ```json
 {"limit": 20}
 ```
@@ -69,7 +69,7 @@ View post feed.
 
 Create new post
 * `Content-Type`: `"application/json"`
-* `?access_tokem=ACCESS_TOKEN`
+* `?access_token=ACCESS_TOKEN`
 ```json
 {
     "type": "image",
@@ -87,7 +87,7 @@ Create new post
 
 View post.
 * `Accept`: `"application/json"`
-* `?access_tokem=ACCESS_TOKEN`
+* `?access_token=ACCESS_TOKEN`
 
 ===
 ### Example response
@@ -121,7 +121,7 @@ View post.
 
 Update post caption.
 * `Content-Type`: `"application/json"`
-* `?access_tokem=ACCESS_TOKEN`
+* `?access_token=ACCESS_TOKEN`
 ```json
 {
     "caption": "",
@@ -135,7 +135,8 @@ Update post caption.
 ## `DELETE posts/{id}`
 
 Delete post.
-* `?access_tokem=ACCESS_TOKEN`
+* `?access_token=ACCESS_TOKEN`
+
 ===
 ### Example response
 * `Status: 200`
