@@ -1,13 +1,13 @@
-[Authentication Service](https://github.com/up1/soa_group7/wiki/Authentication)
+* [Authentication Service](https://github.com/up1/soa_group7/wiki/Authentication)
 
-[User Service](https://github.com/up1/soa_group7/wiki/Authentication-%28User%29)
+* [User Service](https://github.com/up1/soa_group7/wiki/Authentication-%28User%29)
 
-[Follow Service](https://github.com/up1/soa_group7/wiki/Follow-API)
+* [Follow Service](https://github.com/up1/soa_group7/wiki/Follow-API)
 
-[Post Service](https://github.com/up1/soa_group7/wiki/Comment-API)
+* [Post Service](https://github.com/up1/soa_group7/wiki/Comment-API)
 
-[Comment Service](https://github.com/up1/soa_group7/wiki/Comment-API)
+* [Comment Service](https://github.com/up1/soa_group7/wiki/Comment-API)
 
-[Reaction Service](https://github.com/up1/soa_group7/wiki/Reaction-API)
+* [Reaction Service](https://github.com/up1/soa_group7/wiki/Reaction-API)
 
-[Notification Service](https://github.com/up1/soa_group7/wiki/Notification-API)
+* [Notification Service](https://github.com/up1/soa_group7/wiki/Notification-API)
