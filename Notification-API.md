@@ -1,5 +1,3 @@
-# Notification API
-
 ## Get notification
 Get notifications
 
