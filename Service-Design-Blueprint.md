@@ -1,1 +1,1 @@
-[[images/Services-Blueprint/Services-Blueprint.png]]
+[[images/Services-Blueprint/ServicesBlueprint.png]]
