@@ -1,7 +1,7 @@
 ## Get comments
 Get comments of post
 
-### `GET posts/{post_id}/comments`
+### `GET /posts/{post_id}/comments`
 
 #### Header
 * `Accept`: `"application/json"`
@@ -45,7 +45,7 @@ Get comments of post
 ## Comment on post
 Comment on post
 
-### `POST posts/{post_id}/comments`
+### `POST /posts/{post_id}/comments`
 
 #### Header
 * `Content-Type`: `"application/json"`
@@ -68,7 +68,7 @@ Comment on post
 ## Edit comment
 Edit comment on post
 
-### `PUT posts/{post_id}/comments/{comment_id}`
+### `PUT /posts/{post_id}/comments/{comment_id}`
 
 #### Header
 * `Content-Type`: `"application/json"`
@@ -91,7 +91,7 @@ Edit comment on post
 ## Delete comment
 Delete comment.
 
-### `DELETE posts/{post_id}/comments/{comment_id}`
+### `DELETE /posts/{post_id}/comments/{comment_id}`
 
 #### Query Parameters
 * `?access_token=ACCESS_TOKEN`

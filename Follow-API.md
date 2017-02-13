@@ -1,7 +1,7 @@
 ## Get following
 Get the list of users this user follows.
 
-### `GET users/self/follows`
+### `GET /users/self/follows`
 
 #### Header
 * `Accept`: `"application/json"`
@@ -38,7 +38,7 @@ Get the list of users this user follows.
 ## Get follower
 Get the list of users this user is followed by.
 
-### `GET users/self/followed_by`
+### `GET /users/self/followed_by`
 
 #### Header
 * `Accept`: `"application/json"`
@@ -75,7 +75,7 @@ Get the list of users this user is followed by.
 ## Get following of user
 Get the list of users of {id} user follows.
 
-### `GET users/{id}/follows`
+### `GET /users/{id}/follows`
 
 #### Header
 * `Accept`: `"application/json"`
@@ -112,7 +112,7 @@ Get the list of users of {id} user follows.
 ## Get follower of user
 Get the list of users of {id} user is followed by.
 
-### `GET users/{id}/followed_by`
+### `GET /users/{id}/followed_by`
 
 #### Header
 * `Accept`: `"application/json"`
@@ -149,7 +149,7 @@ Get the list of users of {id} user is followed by.
 ## Get relationship
 Get information about a relationship to another user.
 
-### `GET users/{id}/relationship`
+### `GET /users/{id}/relationship`
 
 #### Header
 * `Accept`: `"application/json"`
@@ -178,7 +178,7 @@ Get information about a relationship to another user.
 ## Modify relationship
 Modify the relationship between the current user and the target user.
 
-### `POST users/{id}/relationship`
+### `POST /users/{id}/relationship`
 
 #### Header
 * `Accept`: `"application/json"`

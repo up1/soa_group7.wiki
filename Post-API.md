@@ -1,7 +1,7 @@
 ## View post feed
 View post feed.
 
-### `GET posts`
+### `GET /posts`
 
 #### Header
 * `Content-Type`: `"application/json"`
@@ -80,7 +80,7 @@ View post feed.
 ## Create new post
 Create new post
 
-### `POST posts`
+### `POST /posts`
 
 #### Header
 * `Content-Type`: `"application/json"`
@@ -107,7 +107,7 @@ Create new post
 ## View post
 View post detail.
 
-### `GET posts/{id}`
+### `GET /posts/{id}`
 
 #### Header
 * `Accept`: `"application/json"`
@@ -148,7 +148,7 @@ View post detail.
 ## Edit post
 Update post caption.
 
-### `PUT posts/{id}`
+### `PUT /posts/{id}`
 
 #### Header
 * `Content-Type`: `"application/json"`
@@ -171,7 +171,7 @@ Update post caption.
 ## Delete post
 Delete post.
 
-### `DELETE posts/{id}`
+### `DELETE /posts/{id}`
 
 #### Query Parameters
 * `?access_token=ACCESS_TOKEN`

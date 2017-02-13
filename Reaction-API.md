@@ -1,64 +1,92 @@
-# Reaction API
-
-## `GET posts/{id}/reacts`
-
+## Get reactions
 Get reactions of post
+
+### `GET /posts/{post_id}/reacts`
+
+#### Header
 * `Accept`: `"application/json"`
+
+#### Query Parameters
 * `?access_token=ACCESS_TOKEN`
 
-===
-### Example response
+### Response
 * `Status: 200`
+
+#### Header
 * `Content-Type: "application/json;charset=UTF-8"`
+
+#### Body
 ```json
 {
-    "data": [
-    {
-        "type": "like",
-        "user": {
-            "display_name": "jack",
-            "profile_picture": "",
-            "full_name": "Jack Ma",
-            "id": "66"
+    "reactions": [
+        {
+            "id": 1,
+            "type": "like",
+            "user": {
+                "id": 66,
+                "profile_picture": "path/to/picture",
+                "display_name": "jack"
+            }
         }
-    },
-    ...
     ]
 }
 ```
 
+---
 
-## `POST posts/{id}/reacts`
-
+## Make reaction
 React to post
+
+### `POST /posts/{post_id}/reacts`
+
+#### Header
 * `Content-Type`: `"application/json"`
+
+#### Query Parameters
 * `?access_token=ACCESS_TOKEN`
+
+#### Body
 ```json
-{"type":"haha"}
+{
+    "type": "haha"
+}
 ```
 
-===
-### Example response
-* `Status: 200`
+### Response
+* `Status: 201`
 
-## `PUT posts/{id}/reacts`
+---
 
+## Update reaction (Change reaction)
 Update react on post
+
+### `PUT /posts/{post_id}/reacts/{reaction_id}`
+
+#### Header
 * `Content-Type`: `"application/json"`
+
+#### Query Parameters
 * `?access_token=ACCESS_TOKEN`
+
+#### Body
 ```json
-{"type":"haha"}
+{
+    "type": "haha"
+}
 ```
 
-===
-### Example response
+### Response
 * `Status: 200`
 
-## `DELETE posts/{id}/reacts`
+---
 
-Delete Reaction.
+## Remove reaction
+Remove Reaction on post.
+
+### `DELETE /posts/{post_id}/reacts/{reaction_id}`
+
+#### Query Parameters
 * `?access_token=ACCESS_TOKEN`
 
-===
-### Example response
+### Response
 * `Status: 200`
