@@ -14,8 +14,8 @@
 
 ### Week 5 - 7/02/2017
 - Presentation: Design service & service blueprint
-    - [[Project-Requirement]] :heavy_check_mark: **Complete**
-    - [[State-transition]] :heavy_check_mark: **Complete**
+    - [[Project Requirement]] :heavy_check_mark: **Complete**
+    - [[State Transition]] :heavy_check_mark: **Complete**
     - [[Resources]] :heavy_check_mark: **Complete**
-    - Media types
-    - Service Design Blueprint
+    - [[Media Types]] :heavy_check_mark: **Complete**
+    - [[Service Design Blueprint]] :heavy_check_mark: **Complete**
