@@ -16,6 +16,6 @@
 - Presentation: Design service & service blueprint
     - Requirement
     - State transition
-    - Resource
+    - [[Resources]] :heavy_check_mark: **Complete**
     - Media types
     - Service Design Blueprint
