@@ -1,66 +1,100 @@
-# Comment API
-
-## `GET posts/{id}/comments`
-
+## Get comments
 Get comments of post
+
+### `GET posts/{post_id}/comments`
+
+#### Header
 * `Accept`: `"application/json"`
+
+#### Query Parameters
 * `?access_token=ACCESS_TOKEN`
 
-===
-### Example response
+### Response
 * `Status: 200`
+
+#### Header
 * `Content-Type: "application/json;charset=UTF-8"`
+
+#### Body
 ```json
 {
-    "data": [
-    {
-        "created_time": "1280780324",
-        "text": "Really amazing photo!",
-        "from": {
-            "display_name": "test",
-            "profile_picture": "",
-            "id": 1,
-            "full_name": "test test"
-        },
-        "id": "420"
-    },
-    ...
+    "comments": [
+      {
+          "id": 420,
+          "created_time": 1280780324,
+          "text": "Really amazing photo!",
+          "thumbnail": {
+              "url": "path/to/picture",
+              "width": 612,
+              "height": 612
+          },
+          "from": {
+              "id": 1,
+              "profile_picture": "path/to/picture",
+              "display_name": "test",
+          },
+
+      }
     ]
 }
 ```
+`form` Can be both User detail or `post_id`
 
+---
 
-## `POST posts/{id}/comments`
-
+## Comment on post
 Comment on post
+
+### `POST posts/{post_id}/comments`
+
+#### Header
 * `Content-Type`: `"application/json"`
+
+#### Query Parameters
 * `?access_token=ACCESS_TOKEN`
+
+#### Body
 ```json
-{"text":"aaa"}
+{
+    "text": "new comment"
+}
 ```
 
-===
-### Example response
-* `Status: 200`
+### Response
+* `Status: 201`
 
-## `PUT posts/{id}/comments`
+---
 
+## Edit comment
 Edit comment on post
+
+### `PUT posts/{post_id}/comments/{comment_id}`
+
+#### Header
 * `Content-Type`: `"application/json"`
+
+#### Query Parameters
 * `?access_token=ACCESS_TOKEN`
+
+#### Body
 ```json
-{"text":"aaa"}
+{
+    "text": "update comment"
+}
 ```
 
-===
-### Example response
+### Response
 * `Status: 200`
 
-## `DELETE posts/{id}/comments`
+---
 
+## Delete comment
 Delete comment.
+
+### `DELETE posts/{post_id}/comments/{comment_id}`
+
+#### Query Parameters
 * `?access_token=ACCESS_TOKEN`
 
-===
-### Example response
+### Response
 * `Status: 200`
