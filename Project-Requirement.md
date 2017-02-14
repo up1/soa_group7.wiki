@@ -4,11 +4,10 @@
 - View others user’s profile
 - Follow and Unfollow other users
 - View post from following (Posts feed)
-- View post from interesting (ex. trending tag)
 - Post Picture or Video with description
 - Edit post description
 - Comment on post
 - Edit comment
 - Make reaction on post
-- Edit reaction
+- Change reaction
 - Receive notification when getting reaction or comment on post
