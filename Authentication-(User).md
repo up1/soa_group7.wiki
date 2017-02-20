@@ -1,3 +1,29 @@
+## Register user
+Register a new user (include profile in body)
+
+### `POST /auth/register`
+
+#### Header
+* `Content-Type`: `"application/json"`
+* `Accept`: `"application/json"`
+
+#### Body
+```json
+{
+    "email": "oh.look@it.go",
+    "password": "123456",
+    "full_name": "test test",
+    "bio": "",
+    "profile_picture": "path/to/picture",
+    "display_name": "test"
+}
+```
+
+### Response
+* `Status: 201`
+
+---
+
 ## View my profile
 Get information about the owner of the `access_token`.
 
