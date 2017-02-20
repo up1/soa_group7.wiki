@@ -1,7 +1,7 @@
 ## Register user
 Register a new user (include profile in body)
 
-### `POST /auth/register`
+### `POST /users/register`
 
 #### Header
 * `Content-Type`: `"application/json"`
