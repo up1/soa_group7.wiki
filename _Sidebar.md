@@ -25,4 +25,6 @@
 * [[First service with Spring boot]]
 * [[Run User service]]
 * [[Install Golang & silk]]
+* API Documents
+    * [[Authentication-Docs-API]]
 * [[Markdown Sample]]
