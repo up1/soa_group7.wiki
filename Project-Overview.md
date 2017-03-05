@@ -13,7 +13,10 @@ Shenzhentagram is an Instagram-like application that you can share your photos o
 [[images/Project-Overview/services_architecture_diagram.png]]
 - Authentication
     - Generate JWT Token for accessing the services (Login)
+- User
     - Register new User
+    - Get user information
+    - find user
 - Follower
     - Manage user follow and follower
     - Follow to user (subscribe)
