@@ -112,9 +112,6 @@ View post detail.
 #### Header
 * `Accept`: `"application/json"`
 
-#### Query Parameters
-* `?access_token=ACCESS_TOKEN`
-
 ### Response
 * `Status: 200`
 
