@@ -6,10 +6,7 @@ View post feed.
 #### Header
 * `Content-Type`: `"application/json"`
 * `Accept`: `"application/json"`
-
-#### Query Parameters
-* `?access_token=ACCESS_TOKEN`
-
+* `Authorization`: `Bearer <ACCESS_TOKEN>`
 
 #### Body
 ```json
@@ -84,9 +81,7 @@ Create new post
 
 #### Header
 * `Content-Type`: `"application/json"`
-
-#### Query Parameters
-* `?access_token=ACCESS_TOKEN`
+* `Authorization`: `Bearer <ACCESS_TOKEN>`
 
 #### Body
 ```json
@@ -149,9 +144,7 @@ Update post caption.
 
 #### Header
 * `Content-Type`: `"application/json"`
-
-#### Query Parameters
-* `?access_token=ACCESS_TOKEN`
+* `Authorization`: `Bearer <ACCESS_TOKEN>`
 
 #### Body
 ```json
@@ -170,8 +163,8 @@ Delete post.
 
 ### `DELETE /posts/{id}`
 
-#### Query Parameters
-* `?access_token=ACCESS_TOKEN`
+#### Header
+* `Authorization`: `Bearer <ACCESS_TOKEN>`
 
 ### Response
 * `Status: 200`

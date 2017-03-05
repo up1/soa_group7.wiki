@@ -5,9 +5,7 @@ Get the list of users this user follows.
 
 #### Header
 * `Accept`: `"application/json"`
-
-#### Query Parameters
-* `?access_token=ACCESS_TOKEN`
+* `Authorization`: `Bearer <ACCESS_TOKEN>`
 
 ### Response
 * `Status: 200`
@@ -42,9 +40,7 @@ Get the list of users this user is followed by.
 
 #### Header
 * `Accept`: `"application/json"`
-
-#### Query Parameters
-* `?access_token=ACCESS_TOKEN`
+* `Authorization`: `Bearer <ACCESS_TOKEN>`
 
 ### Response
 * `Status: 200`
@@ -79,9 +75,7 @@ Get the list of users of {id} user follows.
 
 #### Header
 * `Accept`: `"application/json"`
-
-#### Query Parameters
-* `?access_token=ACCESS_TOKEN`
+* `Authorization`: `Bearer <ACCESS_TOKEN>`
 
 ### Response
 * `Status: 200`
@@ -116,9 +110,7 @@ Get the list of users of {id} user is followed by.
 
 #### Header
 * `Accept`: `"application/json"`
-
-#### Query Parameters
-* `?access_token=ACCESS_TOKEN`
+* `Authorization`: `Bearer <ACCESS_TOKEN>`
 
 ### Response
 * `Status: 200`
@@ -153,9 +145,7 @@ Get information about a relationship to another user.
 
 #### Header
 * `Accept`: `"application/json"`
-
-#### Query Parameters
-* `?access_token=ACCESS_TOKEN`
+* `Authorization`: `Bearer <ACCESS_TOKEN>`
 
 ### Response
 * `Status: 200`
@@ -183,9 +173,7 @@ Modify the relationship between the current user and the target user.
 #### Header
 * `Accept`: `"application/json"`
 * `Content-Type`: `"application/json"`
-
-#### Query Parameters
-* `?access_token=ACCESS_TOKEN`
+* `Authorization`: `Bearer <ACCESS_TOKEN>`
 
 #### Body
 ```json

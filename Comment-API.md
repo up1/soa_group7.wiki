@@ -6,9 +6,6 @@ Get comments of post
 #### Header
 * `Accept`: `"application/json"`
 
-#### Query Parameters
-* `?access_token=ACCESS_TOKEN`
-
 ### Response
 * `Status: 200`
 
@@ -49,9 +46,7 @@ Comment on post
 
 #### Header
 * `Content-Type`: `"application/json"`
-
-#### Query Parameters
-* `?access_token=ACCESS_TOKEN`
+* `Authorization`: `Bearer <ACCESS_TOKEN>`
 
 #### Body
 ```json
@@ -72,9 +67,7 @@ Edit comment on post
 
 #### Header
 * `Content-Type`: `"application/json"`
-
-#### Query Parameters
-* `?access_token=ACCESS_TOKEN`
+* `Authorization`: `Bearer <ACCESS_TOKEN>`
 
 #### Body
 ```json
@@ -93,8 +86,8 @@ Delete comment.
 
 ### `DELETE /posts/{post_id}/comments/{comment_id}`
 
-#### Query Parameters
-* `?access_token=ACCESS_TOKEN`
+#### Header
+* `Authorization`: `Bearer <ACCESS_TOKEN>`
 
 ### Response
 * `Status: 200`

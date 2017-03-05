@@ -6,9 +6,7 @@ Get notifications
 #### Header
 * `Content-Type`: `"application/json"`
 * `Accept`: `"application/json"`
-
-#### Query Parameters
-* `?access_token=ACCESS_TOKEN`
+* `Authorization`: `Bearer <ACCESS_TOKEN>`
 
 #### Body
 ```json
@@ -75,49 +73,73 @@ Get notifications
 }
 ```
 
+---
 
-## Make notificaiton
-Make new notifications
+## Make comment notification
+Make new comment notifications
 
-### `POST /notifications`
+### `POST /notifications/comment`
 **NOT VISIBLE TO OUTSIDE**
 
 #### Header
 * `Content-Type`: `"application/json"`
-
-#### Query Parameters
-* `?access_token=ACCESS_TOKEN`
+* `Authorization`: `Bearer <ACCESS_TOKEN>`
 
 #### Body
-- Make comment notification
 ```json
 {
-    "type": "comment",
-    "from": {
-        "post_id": 1,
-        "comment_id": 1
-    }
+    "to": 1,
+    "comment_id": 1
 }
 ```
-- Make reaction notification
+`to` => POST_ID
+
+### Response
+* `Status: 201`
+
+---
+
+## Make reaction notification
+Make new reaction notifications
+
+### `POST /notifications/reaction`
+**NOT VISIBLE TO OUTSIDE**
+
+#### Header
+* `Content-Type`: `"application/json"`
+* `Authorization`: `Bearer <ACCESS_TOKEN>`
+
+#### Body
 ```json
 {
-    "type": "reaction",
-    "from": {
-        "post_id": 1,
-        "reaction_id": 1
-    }
+    "to": 1,
+    "reaction_id": 1
 }
 ```
-- Make followed_by notification
+`to` => POST_ID
+
+### Response
+* `Status: 201`
+
+---
+
+## Make follow notification
+Make new follow notifications
+
+### `POST /notifications/follow`
+**NOT VISIBLE TO OUTSIDE**
+
+#### Header
+* `Content-Type`: `"application/json"`
+* `Authorization`: `Bearer <ACCESS_TOKEN>`
+
+#### Body
 ```json
 {
-    "type": "followed_by",
-    "from": {
-        "id": 66,
-    }
+    "to": 1
 }
 ```
+`to` => USER_ID that followed
 
 ### Response
 * `Status: 201`

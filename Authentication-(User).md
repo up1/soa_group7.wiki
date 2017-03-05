@@ -31,9 +31,7 @@ Get information about the owner of the `access_token`.
 
 #### Header
 * `Accept`: `"application/json"`
-
-#### Query Parameters
-* `?access_token=ACCESS_TOKEN`
+* `Authorization`: `Bearer <ACCESS_TOKEN>`
 
 ### Response
 * `Status: 200`
@@ -65,9 +63,7 @@ Edit information about the owner of the `access_token`.
 
 #### Header
 * `Content-Type`: `"application/json"`
-
-#### Query Parameters
-* `?access_token=ACCESS_TOKEN`
+* `Authorization`: `Bearer <ACCESS_TOKEN>`
 
 #### Body
 ```json
@@ -91,9 +87,7 @@ Get information about a user.
 
 #### Header
 * `Accept`: `"application/json"`
-
-#### Query Parameters
-* `?access_token=ACCESS_TOKEN`
+* `Authorization`: `Bearer <ACCESS_TOKEN>`
 
 ### Response
 * `Status: 200`
@@ -125,9 +119,9 @@ Get a list of users matching the query name.
 
 #### Header
 * `Accept`: `"application/json"`
+* `Authorization`: `Bearer <ACCESS_TOKEN>`
 
 #### Query Parameters
-* `?access_token=ACCESS_TOKEN`
 * `?name=aaa` Search in full_name and display_name
 
 ### Response
