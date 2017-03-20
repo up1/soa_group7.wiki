@@ -1,3 +1,5 @@
+[Resources (Google Sheets)](https://docs.google.com/spreadsheets/d/1uVrQ9Htw3ilPNmY5TEB8type_NYLG6kBHFvD0oOf_II/edit)
+
 * [Authentication Service](https://github.com/up1/soa_group7/wiki/Authentication)
 
 * [User Service](https://github.com/up1/soa_group7/wiki/Authentication-%28User%29)
@@ -12,4 +14,3 @@
 
 * [Notification Service](https://github.com/up1/soa_group7/wiki/Notification-API)
 
-https://docs.google.com/spreadsheets/d/1uVrQ9Htw3ilPNmY5TEB8type_NYLG6kBHFvD0oOf_II/edit
