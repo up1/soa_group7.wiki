@@ -19,6 +19,7 @@
         * [[Notification Service|Notification-API]]
     * [[Media Types]]
     * [[Service Design Blueprint]]
+    * [[Database Schema]]
     * [[Services Port Mapping]]
 * [[Setup Java]]
 * [[Setup Apache Maven]]
