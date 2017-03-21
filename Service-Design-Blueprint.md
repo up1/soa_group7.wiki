@@ -7,8 +7,8 @@
 [See Full Image](https://raw.githubusercontent.com/wiki/up1/soa_group7/images/Services-Blueprint/UserBlueprint.png)
 
 #### Follow Blueprint
-[[images/Services-Blueprint/FollowBlueprint.png]]
-[See Full Image](https://raw.githubusercontent.com/wiki/up1/soa_group7/images/Services-Blueprint/FollowBlueprint.png)
+![Imgur](http://i.imgur.com/N8pXTKt.png)
+[See Full Image](http://imgur.com/a/sxAJA)
 
 #### Post Blueprint
 [[images/Services-Blueprint/PostBlueprint.png]]
