@@ -139,4 +139,4 @@ Update Notifications
 ```
 
 ### Response
-* `Status: 201`
+* `Status: 200`
