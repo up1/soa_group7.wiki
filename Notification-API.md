@@ -95,3 +95,48 @@ Create new Notifications
 * `Status: 201`
 
 ---
+
+## Update Notifications
+Update Notifications
+
+### `POST /notifications/update`
+**NOT VISIBLE TO OUTSIDE**
+
+#### Header
+* `Content-Type`: `"application/json"`
+* `Authorization`: `Bearer <ACCESS_TOKEN>`
+
+#### Body
+```json
+[
+  {
+    "id": 127,
+    "userId": 1,
+    "type": "reaction",
+    "text": "kkkkkkkkkkkkkkkkkkkk",
+    "thumbnail": "http://dummyimage.com/220x192.bmp/cc0000/ffffff",
+    "checkStatus": 0,
+    "notification_id": 114,
+    "notification": {
+      "id": 114,
+      "reaction_id": 11111
+    }
+  },
+  {
+    "id": 128,
+    "userId": 1,
+    "type": "followed_by",
+    "text": "gggggggggggggggggggggg",
+    "thumbnail": "http://dummyimage.com/200x197.bmp/cc0000/ffffff",
+    "checkStatus": 0,
+    "notification_id": 110,
+    "notification": {
+      "id": 110,
+      "userId": 111111
+    }
+  }
+ ]
+```
+
+### Response
+* `Status: 201`
