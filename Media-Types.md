@@ -103,10 +103,17 @@
 
 ```javascript
 {
-    "id": 420,
-    "type": "comment" || "reaction" || "followed_by",
-    "text": "Jack like your photo",
-    "thumbnail": Image,
-    "from": User (minimal) || { "post_id": 1, "comment_id": 1 || "reaction_id": 1 }
+  "id": 2,
+  "userId": 6,
+  "type": "comment",
+  "text": "37skrH8907rRwj2i4tZA",
+  "thumbnail": "http://dummyimage.com/181x116.bmp/5fa2dd/ffffff",
+  "checkStatus": 1,
+  "time": 1490414692000,
+  "notification": {
+    "id": 2,
+    "post_id": 2,
+    "comment_id": 2
+  }
 }
 ```
