@@ -1,5 +1,5 @@
-## Get notification
-Get notifications
+## Get notification by User
+Get notifications by User
 
 ### `GET /notifications`
 
@@ -9,7 +9,7 @@ Get notifications
 * `Content-Type`: `"application/json"`
 * `Authorization`: `Bearer <ACCESS_TOKEN>`
 
-#### params
+#### Params
 ```parameter
 limit=20,
 page=0
@@ -55,10 +55,10 @@ page=0
 
 ---
 
-## Make comment notification
-Make new comment notifications
+## Create Notifications
+Create new Notifications
 
-### `POST /notifications/comment`
+### `POST /notifications/create`
 **NOT VISIBLE TO OUTSIDE**
 
 #### Header
@@ -67,59 +67,31 @@ Make new comment notifications
 
 #### Body
 ```json
-{
-    "to": 1,
-    "comment_id": 1
-}
+[
+  {
+    
+    "userId": 1,
+    "type": "reaction",
+    "text": "0y2cYXh7R1518tT5Ej99",
+    "thumbnail": "http://dummyimage.com/220x192.bmp/cc0000/ffffff",
+    "notification": {
+      "reaction_id": 2
+    }
+  },
+  {
+    
+    "userId": 1,
+    "type": "followed_by",
+    "text": "A809F80F70qc4ZN8S2ky",
+    "thumbnail": "http://dummyimage.com/200x197.bmp/cc0000/ffffff",
+	"notification": {
+      "userId": 2
+    }
+  }
+ ]
 ```
-`to` => POST_ID
 
 ### Response
 * `Status: 201`
 
 ---
-
-## Make reaction notification
-Make new reaction notifications
-
-### `POST /notifications/reaction`
-**NOT VISIBLE TO OUTSIDE**
-
-#### Header
-* `Content-Type`: `"application/json"`
-* `Authorization`: `Bearer <ACCESS_TOKEN>`
-
-#### Body
-```json
-{
-    "to": 1,
-    "reaction_id": 1
-}
-```
-`to` => POST_ID
-
-### Response
-* `Status: 201`
-
----
-
-## Make follow notification
-Make new follow notifications
-
-### `POST /notifications/follow`
-**NOT VISIBLE TO OUTSIDE**
-
-#### Header
-* `Content-Type`: `"application/json"`
-* `Authorization`: `Bearer <ACCESS_TOKEN>`
-
-#### Body
-```json
-{
-    "to": 1
-}
-```
-`to` => USER_ID that followed
-
-### Response
-* `Status: 201`
