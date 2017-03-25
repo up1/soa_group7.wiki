@@ -55,7 +55,7 @@ page=0
 
 ---
 
-## Create Notifications
+## POST Create Notifications
 Create new Notifications
 
 ### `POST /notifications/create`
@@ -96,10 +96,10 @@ Create new Notifications
 
 ---
 
-## Update Notifications
-Update Notifications
+## Put Update Notifications
+Put Update Notifications
 
-### `POST /notifications/update`
+### `PUT /notifications/update`
 **NOT VISIBLE TO OUTSIDE**
 
 #### Header
