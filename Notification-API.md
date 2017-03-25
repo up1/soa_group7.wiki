@@ -8,12 +8,10 @@ Get notifications
 * `Accept`: `"application/json"`
 * `Authorization`: `Bearer <ACCESS_TOKEN>`
 
-#### Body
-```json
-{
-    "limit": 20,
-    "next": 20
-}
+#### params
+```params
+limit=20,
+page=0
 ```
 
 ### Response
