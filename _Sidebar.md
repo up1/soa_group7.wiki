@@ -26,8 +26,7 @@
     * [[File structure|File-structure-of-Maven-Project]]
 * [[First service with Spring boot]]
 * [[Run User service]]
+* [[Using-Spring-boot-Profile-specific-properties]]
 * [[Install Golang & silk]]
 * [[GCP Container Engine with Kubernetes]]
-* API Documents
-    * [[Authentication-Docs-API]]
 * [[Markdown Sample]]
