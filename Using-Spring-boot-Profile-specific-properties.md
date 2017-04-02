@@ -1,3 +1,5 @@
+- TODO add images and example
+
 Spring Profiles provide a way to segregate parts of your application configuration and make it only available in certain environments.
 
 At first, Spring load `application.properties` and then load the **Default** profile `application-default.properties` (if no any proflie provide in environment variable or program arguments)
