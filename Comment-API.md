@@ -14,8 +14,7 @@ Get comments of post
 
 #### Body
 ```json
-{
-    "comments": [
+[
       {
           "id": 420,
           "created_time": 1280780324,
@@ -33,7 +32,6 @@ Get comments of post
 
       }
     ]
-}
 ```
 `form` Can be both User detail or `post_id`
 
