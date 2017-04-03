@@ -1,14 +1,14 @@
 #### Register Blueprint
-[[images/Services-Blueprint/RegisterBlueprint.png]]
-[See Full Image](https://raw.githubusercontent.com/wiki/up1/soa_group7/images/Services-Blueprint/RegisterBlueprint.png)
+![Imgur](http://i.imgur.com/491R9AG.jpg)
+[See Full Image](http://imgur.com/491R9AG)
 
 #### Post Blueprint
-[[images/Services-Blueprint/PostBlueprint.png]]
-[See Full Image](https://raw.githubusercontent.com/wiki/up1/soa_group7/images/Services-Blueprint/PostBlueprint.png)
+![Imgur](http://i.imgur.com/QgAWOiq.jpg)
+[See Full Image](http://imgur.com/QgAWOiq)
 
 #### User Blueprint
-[[images/Services-Blueprint/UserBlueprint.png]]
-[See Full Image](https://raw.githubusercontent.com/wiki/up1/soa_group7/images/Services-Blueprint/UserBlueprint.png)
+![Imgur](http://i.imgur.com/9Pu2tmN.jpg)
+[See Full Image](http://imgur.com/9Pu2tmN)
 
 #### Follow Blueprint
 ![Imgur](http://i.imgur.com/N8pXTKt.png)
