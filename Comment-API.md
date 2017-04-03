@@ -16,21 +16,14 @@ Get comments of post
 ```json
 [
       {
-          "id": 420,
-          "created_time": 1280780324,
-          "text": "Really amazing photo!",
-          "thumbnail": {
-              "url": "path/to/picture",
-              "width": 612,
-              "height": 612
-          },
-          "from": {
-              "id": 1,
-              "profile_picture": "path/to/picture",
-              "display_name": "test",
-          },
-
-      }
+    "_id": "58e1e9e8ee063f0c641c2ef1",
+    "createdAt": "2017-04-03T06:21:28.789Z",
+    "updatedAt": "2017-04-03T06:31:57.494Z",
+    "text": "Hello Update",
+    "userId": 1,
+    "postId": 123456,
+    "__v": 0
+  }
     ]
 ```
 `form` Can be both User detail or `post_id`
