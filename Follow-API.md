@@ -14,7 +14,7 @@ Get the list of users this user follows.
 * `Content-Type: "application/json;charset=UTF-8"`
 
 #### Body
-```json
+```js
 {
     "users": [
         {
