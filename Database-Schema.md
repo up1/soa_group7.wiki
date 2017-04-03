@@ -1,2 +1,2 @@
-[[images/Database-Schema/DatabaseSchema.png]]
-[See Full Image](https://raw.githubusercontent.com/wiki/up1/soa_group7/images/Database-Schema/DatabaseSchema.png)
+![Imgur](http://i.imgur.com/ooONbyh.jpg)
+[See Full Image](http://imgur.com/ooONbyh)
