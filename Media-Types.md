@@ -7,10 +7,10 @@
     "bio": "my bio",
     "profile_picture": "path/to/picture",
     "display_name": "mynickname",
-    "counts": {
-        "follows": 420,
-        "followed_by": 3410
-    }
+    "follows": 420,
+    "followed_by": 3410,
+    "post_count": 5,
+    "role" : "USER"
 }
 ```
 
