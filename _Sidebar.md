@@ -6,6 +6,7 @@
     * [Pichai Sivawat](https://github.com/PhompAng)
     * [Supanut Suantawee](https://github.com/EndIess)
 * [[Assignment List]]
+    * [[Personal Responsibility]]
 * [[Project Overview]]
     * [[Project Requirement]]
     * [[State Transition]]
