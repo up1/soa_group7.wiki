@@ -1,5 +1,8 @@
-Welcome to the soa_group7 wiki!
+# Welcome to the soa_group7/shenzhentagram wiki!
 
-[[Personal Responsibility]]
+APIs Doucument (Gateway) : http://35.185.168.160/swagger-ui.html
+Monitoring : soon
 
-### [[Assignment list]]
+### Important links
+- [[Assignment list]]
+- [[Personal Responsibility]]
