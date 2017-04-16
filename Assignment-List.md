@@ -23,3 +23,8 @@
 ### Week ? - 14/03/2017
 - [[Service-Design-Blueprint]] :heavy_check_mark: **Complete**
 - [[Database-Schema]] :heavy_check_mark: **Complete**
+
+### Week ? - ??/??/??
+- Add prometheus to Spring boot
+- [[Prometheus-installation]] :heavy_check_mark: **Complete**
+- [[Grafana-installation]] :heavy_check_mark: **Complete**
