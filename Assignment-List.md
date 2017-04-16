@@ -28,3 +28,4 @@
 - Add prometheus to Spring boot
 - [[Prometheus-installation]] :heavy_check_mark: **Complete**
 - [[Grafana-installation]] :heavy_check_mark: **Complete**
+- [[Setup Prometheus to project]]
