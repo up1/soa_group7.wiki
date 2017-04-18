@@ -25,7 +25,7 @@
 - [[Database-Schema]] :heavy_check_mark: **Complete**
 
 ### Week ? - ??/??/??
-- Add prometheus to Spring boot
+- [[Setup Prometheus to project]] :heavy_check_mark: **Complete**
 - [[Prometheus-installation]] :heavy_check_mark: **Complete**
 - [[Grafana-installation]] :heavy_check_mark: **Complete**
-- [[Setup Prometheus to project]]
+- 
