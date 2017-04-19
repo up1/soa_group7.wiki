@@ -32,7 +32,7 @@ page=0
     "thumbnail": "http://dummyimage.com/226x178.jpg/5fa2dd/ffffff",
     "checkStatus": 1,
     "time": 1490443440000,
-    "notification": {
+    "from": {
       "id": 22,
       "reaction_id": 22
     }
@@ -45,7 +45,7 @@ page=0
     "thumbnail": "http://dummyimage.com/234x232.bmp/cc0000/ffffff",
     "checkStatus": 1,
     "time": 1490443440000,
-    "notification": {
+    "from": {
       "id": 44,
       "reaction_id": 44
     }
@@ -74,7 +74,7 @@ Create new Notifications
     "type": "reaction",
     "text": "0y2cYXh7R1518tT5Ej99",
     "thumbnail": "http://dummyimage.com/220x192.bmp/cc0000/ffffff",
-    "notification": {
+    "from": {
       "reaction_id": 2
     }
   },
@@ -84,7 +84,7 @@ Create new Notifications
     "type": "followed_by",
     "text": "A809F80F70qc4ZN8S2ky",
     "thumbnail": "http://dummyimage.com/200x197.bmp/cc0000/ffffff",
-	"notification": {
+    "from": {
       "userId": 2
     }
   }
@@ -117,7 +117,7 @@ Put Update Notifications
     "thumbnail": "http://dummyimage.com/220x192.bmp/cc0000/ffffff",
     "checkStatus": 0,
     "notification_id": 114,
-    "notification": {
+    "from": {
       "id": 114,
       "reaction_id": 11111
     }
@@ -130,7 +130,7 @@ Put Update Notifications
     "thumbnail": "http://dummyimage.com/200x197.bmp/cc0000/ffffff",
     "checkStatus": 0,
     "notification_id": 110,
-    "notification": {
+    "from": {
       "id": 110,
       "userId": 111111
     }
