@@ -119,7 +119,7 @@ ENTRYPOINT [ "sh", "-c", "java -jar app.jar" ]
 
 
 
-[[images/Deployments-with-Docker/9png]]
+[[images/Deployments-with-Docker/9.png]]
 
 
 
