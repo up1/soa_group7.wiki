@@ -1,6 +1,6 @@
 # User Service
 
-#### Create MySQL Container for User Service 
+### Create MySQL Container for User Service 
 
 ```sh
 docker container run  -d --name mysql-user \
@@ -15,7 +15,7 @@ docker container run  -d --name mysql-user \
 
 
 
-#### Compile User Service 
+### Compile User Service 
 
 ```sh
 mvn clean package
@@ -27,7 +27,7 @@ mvn clean package
 
 
 
-#### Create Dockerfile for User Service
+### Create Dockerfile for User Service
 
 /user-service/Dockerfile
 
@@ -43,7 +43,7 @@ ENTRYPOINT [ "sh", "-c", "java -jar app.jar" ]
 
 
 
-#### Create User Service Docker Image
+### Create User Service Docker Image
 
 ```sh
 docker image build -t user-service .
@@ -55,7 +55,7 @@ docker image build -t user-service .
 
 
 
-#### Create user-service container  and Link to mysql-user container
+### Create user-service container  and Link to mysql-user container
 
 ```sh
 docker container run  -d --name user-service \
@@ -69,7 +69,7 @@ docker container run  -d --name user-service \
 
 
 
-#### Test User Service
+### Test User Service
 
 
 
@@ -81,7 +81,7 @@ docker container run  -d --name user-service \
 
 
 
-#### Create MySQL Container for User Service 
+### Create MySQL Container for User Service 
 
 ```sh
 docker container run  -d --name mysql-order  \
@@ -95,7 +95,7 @@ docker container run  -d --name mysql-order  \
 
 
 
-#### Compile Order Service 
+### Compile Order Service 
 
 ```sh
 mvn clean package
@@ -107,7 +107,7 @@ mvn clean package
 
 
 
-#### Create Dockerfile for User Service
+### Create Dockerfile for User Service
 
 /order-service/Dockerfile
 
@@ -123,7 +123,7 @@ ENTRYPOINT [ "sh", "-c", "java -jar app.jar" ]
 
 
 
-#### Create Order Service Docker Image
+### Create Order Service Docker Image
 
 ```sh
 docker image build -t order-service .
@@ -135,7 +135,7 @@ docker image build -t order-service .
 
 
 
-#### Create user-service container  and Link to mysql-user container
+### Create user-service container  and Link to mysql-user container
 
 ```sh
 docker container run  -d --name order-service \
@@ -150,7 +150,7 @@ docker container run  -d --name order-service \
 
 
 
-#### Test User Service
+### Test User Service
 
 
 
