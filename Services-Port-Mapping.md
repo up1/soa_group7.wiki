@@ -7,3 +7,7 @@
 |9005|Authentication Service|
 |9006|Comment Service|
 |9007|Reaction Service|
+
+Mongodb Server administration
+user: admin
+pwd: admin@shenzhentagram07
