@@ -16,7 +16,7 @@
 |Authentication|Jiravat Boonkumnerd<br>Chaniwat Seangchai|
 |User|Supanut Suantawee<br>Chaniwat Seangchai|
 |Follow|Supanut Suantawee|
-|Post|Supanut Suantawee|
+|Post|Pichai Sivawat|
 |Comment|Jiravat Boonkumnerd|
 |Reaction|Pichai Sivawat|
 |Notification|Jiravat Boonkumnerd|
