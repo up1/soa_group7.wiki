@@ -28,4 +28,4 @@
 - [[Setup Prometheus to project]] :heavy_check_mark: **Complete**
 - [[Prometheus-installation]] :heavy_check_mark: **Complete**
 - [[Grafana-installation]] :heavy_check_mark: **Complete**
-- 
+- [[Deployments-with-Docker]] :heavy_check_mark: **Complete**
