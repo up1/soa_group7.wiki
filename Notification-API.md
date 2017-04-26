@@ -3,74 +3,62 @@ Get notifications by User
 
 ### `GET /notifications`
 
+#### URL Example http://127.0.0.1:9003/notifications?limit=2&page=0
+
 #### Header
 * `Content-Type`: `"application/json"`
 * `Authorization`: `Bearer <ACCESS_TOKEN>`
 
-#### Query Parameters
-* `?page=Integer` current page (start at 0)
-* `?size=Integer` limit fetch post count
-* `?offset=Integer` offset start to fetch post
+#### Params
+```parameter
+limit=20,
+page=0
+```
 
 ### Response
 * `Status: 200`
 
 #### Header
-* `Content-Type: "application/json"`
+* `Content-Type: "application/json;charset=UTF-8"`
 
 #### Body
-```javascript
-{
-    "content": [
-        {
-            "id": Integer,
-            "type": "comment",
-            "text": String,
-            "thumbnail": String, // path to post picture
-            "from": {
-                "post_id": Integer,
-                "comment_id": String
-            },
-        },
-        {
-            "id": Integer,
-            "type": "reaction",
-            "text": String,
-            "thumbnail": String, // path to post picture
-            "from": {
-                "post_id": Integer,
-                "reaction_id": Integer
-            },
-        },
-        {
-            "id": Integer,
-            "type": "followed_by",
-            "text": String
-            "from": {
-                "id": Integer,
-                "username": String,
-                "display_name": String,
-                "profile_picture": String // path to profile picture
-            },
-        },
-        ...
-    ],
-    "first": Boolean, // is first page
-    "last": Boolean, // is last page
-    "totalPages": Integer, // total page
-    "totalElements": Integer, // total elements
-    "size": Integer, // request size
-    "number": Integer, // request page
-    "numberOfElements": Integer // returned count
-}
+```json
+[
+  {
+    "id": 22,
+    "userId": 1,
+    "type": "reaction",
+    "text": "665I442uLjF0KZL1yi9r",
+    "thumbnail": "http://dummyimage.com/226x178.jpg/5fa2dd/ffffff",
+    "checkStatus": 1,
+    "time": 1490443440000,
+    "from": {
+      "id": 22,
+      "reaction_id": 22
+    }
+  },
+  {
+    "id": 44,
+    "userId": 1,
+    "type": "reaction",
+    "text": "soBk8nhB3l45119b33b6",
+    "thumbnail": "http://dummyimage.com/234x232.bmp/cc0000/ffffff",
+    "checkStatus": 1,
+    "time": 1490443440000,
+    "from": {
+      "id": 44,
+      "reaction_id": 44
+    }
+  }
+]
 ```
 
 ---
 
-## Make comment notification
-Make new comment notifications
+## POST Create Notifications
+Create new Notifications
 
-### `POST /notifications/comment`
+### `POST /notifications/create`
 **NOT VISIBLE TO OUTSIDE**
 
 #### Header
@@ -78,23 +66,40 @@ Make new comment notifications
 * `Authorization`: `Bearer <ACCESS_TOKEN>`
 
 #### Body
-```javascript
-{
-    "to": Integer,
-    "comment_id": Integer
-}
+```json
+[
+  {
+    
+    "userId": 1,
+    "type": "reaction",
+    "text": "0y2cYXh7R1518tT5Ej99",
+    "thumbnail": "http://dummyimage.com/220x192.bmp/cc0000/ffffff",
+    "from": {
+      "reaction_id": 2
+    }
+  },
+  {
+    
+    "userId": 1,
+    "type": "followed_by",
+    "text": "A809F80F70qc4ZN8S2ky",
+    "thumbnail": "http://dummyimage.com/200x197.bmp/cc0000/ffffff",
+    "from": {
+      "userId": 2
+    }
+  }
+ ]
 ```
-`to` => POST_ID
 
 ### Response
 * `Status: 201`
 
 ---
 
-## Make reaction notification
-Make new reaction notifications
+## Put Update Notifications
+Put Update Notifications
 
-### `POST /notifications/reaction`
+### `PUT /notifications/update`
 **NOT VISIBLE TO OUTSIDE**
 
 #### Header
@@ -102,56 +107,35 @@ Make new reaction notifications
 * `Authorization`: `Bearer <ACCESS_TOKEN>`
 
 #### Body
-```javascript
-{
-    "to": Integer,
-    "reaction_id": Integer
-}
-```
-`to` => POST_ID
-
-### Response
-* `Status: 201`
-
----
-
-## Make follow notification
-Make new follow notifications
-
-### `POST /notifications/follow`
-**NOT VISIBLE TO OUTSIDE**
-
-#### Header
-* `Content-Type`: `"application/json"`
-* `Authorization`: `Bearer <ACCESS_TOKEN>`
-
-#### Body
-```javascript
-{
-    "to": Integer
-}
-```
-`to` => USER_ID that followed
-
-### Response
-* `Status: 201`
-
----
-
-## Read Notifications
-Update read notifications state
-
-### `POST /notifications/read`
-
-#### Header
-* `Content-Type`: `"application/json"`
-* `Authorization`: `Bearer <ACCESS_TOKEN>`
-
-#### Body
-```javascript
-{
-    "ids": Integer[]
-}
+```json
+[
+  {
+    "id": 127,
+    "userId": 1,
+    "type": "reaction",
+    "text": "kkkkkkkkkkkkkkkkkkkk",
+    "thumbnail": "http://dummyimage.com/220x192.bmp/cc0000/ffffff",
+    "checkStatus": 0,
+    "notification_id": 114,
+    "from": {
+      "id": 114,
+      "reaction_id": 11111
+    }
+  },
+  {
+    "id": 128,
+    "userId": 1,
+    "type": "followed_by",
+    "text": "gggggggggggggggggggggg",
+    "thumbnail": "http://dummyimage.com/200x197.bmp/cc0000/ffffff",
+    "checkStatus": 0,
+    "notification_id": 110,
+    "from": {
+      "id": 110,
+      "userId": 111111
+    }
+  }
+ ]
 ```
 
 ### Response

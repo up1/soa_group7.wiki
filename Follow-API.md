@@ -11,19 +11,24 @@ Get the list of users this user follows.
 * `Status: 200`
 
 #### Header
-* `Content-Type: "application/json"`
+* `Content-Type: "application/json;charset=UTF-8"`
 
 #### Body
-```javascript
-[
-    {
-        "id": Integer,
-        "username": String,
-        "display_name": String,
-        "profile_picture": String // path to profile picture
-    },
-    ...
-]
+```js
+{
+    "users": [
+        {
+            "id": 1,
+            "profile_picture": "path/to/picture",
+            "display_name": "mynickname"
+        },
+        {
+            "id": 2,
+            "profile_picture": "path/to/picture",
+            "display_name": "mynickname"
+        }
+    ]
+}
 ```
 
 ---
@@ -34,25 +39,31 @@ Get the list of users this user is followed by.
 ### `GET /users/self/followed_by`
 
 #### Header
+* `Accept`: `"application/json"`
 * `Authorization`: `Bearer <ACCESS_TOKEN>`
 
 ### Response
 * `Status: 200`
 
 #### Header
-* `Content-Type: "application/json"`
+* `Content-Type: "application/json;charset=UTF-8"`
 
 #### Body
-```javascript
-[
-    {
-        "id": Integer,
-        "username": String,
-        "display_name": String,
-        "profile_picture": String // path to profile picture
-    },
-    ...
-]
+```json
+{
+    "users": [
+        {
+            "id": 1,
+            "profile_picture": "path/to/picture",
+            "display_name": "mynickname"
+        },
+        {
+            "id": 2,
+            "profile_picture": "path/to/picture",
+            "display_name": "mynickname"
+        }
+    ]
+}
 ```
 
 ---
@@ -63,25 +74,31 @@ Get the list of users of {id} user follows.
 ### `GET /users/{id}/follows`
 
 #### Header
+* `Accept`: `"application/json"`
 * `Authorization`: `Bearer <ACCESS_TOKEN>`
 
 ### Response
 * `Status: 200`
 
 #### Header
-* `Content-Type: "application/json`
+* `Content-Type: "application/json;charset=UTF-8"`
 
 #### Body
-```javascript
-[
-    {
-        "id": Integer,
-        "username": String,
-        "display_name": String,
-        "profile_picture": String // path to profile picture
-    },
-    ...
-]
+```json
+{
+    "users": [
+        {
+            "id": 1,
+            "profile_picture": "path/to/picture",
+            "display_name": "mynickname"
+        },
+        {
+            "id": 2,
+            "profile_picture": "path/to/picture",
+            "display_name": "mynickname"
+        }
+    ]
+}
 ```
 
 ---
@@ -92,25 +109,31 @@ Get the list of users of {id} user is followed by.
 ### `GET /users/{id}/followed_by`
 
 #### Header
+* `Accept`: `"application/json"`
 * `Authorization`: `Bearer <ACCESS_TOKEN>`
 
 ### Response
 * `Status: 200`
 
 #### Header
-* `Content-Type: "application/json"`
+* `Content-Type: "application/json;charset=UTF-8"`
 
 #### Body
-```javascript
-[
-    {
-        "id": Integer,
-        "username": String,
-        "display_name": String,
-        "profile_picture": String // path to profile picture
-    },
-    ...
-]
+```json
+{
+    "users": [
+        {
+            "id": 1,
+            "profile_picture": "path/to/picture",
+            "display_name": "mynickname"
+        },
+        {
+            "id": 2,
+            "profile_picture": "path/to/picture",
+            "display_name": "mynickname"
+        }
+    ]
+}
 ```
 
 ---
@@ -121,19 +144,20 @@ Get information about a relationship to another user.
 ### `GET /users/{id}/relationship`
 
 #### Header
+* `Accept`: `"application/json"`
 * `Authorization`: `Bearer <ACCESS_TOKEN>`
 
 ### Response
 * `Status: 200`
 
 #### Header
-* `Content-Type: "application/json"`
+* `Content-Type: "application/json;charset=UTF-8"`
 
 #### Body
-```javascript
+```json
 {
-    "outgoing_status": "(followed|none)",
-    "incoming_status": "(followed_by|none)"
+    "outgoing_status": "none",
+    "incoming_status": "followed_by"
 }
 ```
 `outgoing_status` Your relationship to the user. Can be `followed` or `none`.<br>
@@ -147,13 +171,14 @@ Modify the relationship between the current user and the target user.
 ### `POST /users/{id}/relationship`
 
 #### Header
+* `Accept`: `"application/json"`
 * `Content-Type`: `"application/json"`
 * `Authorization`: `Bearer <ACCESS_TOKEN>`
 
 #### Body
-```javascript
+```json
 {
-    "action": "(follow|unfollow)"
+    "action": "follow"
 }
 ```
 `action` Action to modify the relationship between you and the target user. Can be `follow` or `unfollow`.
@@ -162,12 +187,12 @@ Modify the relationship between the current user and the target user.
 * `Status: 200`
 
 #### Header
-* `Content-Type: "application/json"`
+* `Content-Type: "application/json;charset=UTF-8"`
 
 #### Body
-```javascript
+```json
 {
-    "outgoing_status": "(followed|none)"
+    "outgoing_status": "follow"
 }
 ```
 `outgoing_status` Your relationship to the user. Can be `followed` or `none`.
