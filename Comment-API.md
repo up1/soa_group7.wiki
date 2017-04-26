@@ -3,28 +3,38 @@ Get comments of post
 
 ### `GET /posts/{post_id}/comments`
 
-#### Header
-* `Accept`: `"application/json"`
-
 ### Response
 * `Status: 200`
 
 #### Header
-* `Content-Type: "application/json;charset=UTF-8"`
+* `Content-Type: "application/json"`
 
 #### Body
-```json
-[
-      {
-    "_id": "58e1e9e8ee063f0c641c2ef1",
-    "createdAt": "2017-04-03T06:21:28.789Z",
-    "updatedAt": "2017-04-03T06:31:57.494Z",
-    "text": "Hello Update",
-    "userId": 1,
-    "postId": 123456,
-    "__v": 0
-  }
-    ]
+```javascript
+{
+    "content": [
+        {
+            "_id": String,
+            "text": String,
+            "user": {
+                "id": Integer,
+                "username": String,
+                "display_name": String,
+                "profile_picture": String // path to profile picture
+            },
+            "createdAt": Date,
+            "updatedAt": Date
+        },
+        ...
+    ],
+    "first": Boolean, // is first page
+    "last": Boolean, // is last page
+    "totalPages": Integer, // total page
+    "totalElements": Integer, // total elements
+    "size": Integer, // request size
+    "number": Integer, // request page
+    "numberOfElements": Integer // returned count
+}
 ```
 `form` Can be both User detail or `post_id`
 
@@ -40,14 +50,33 @@ Comment on post
 * `Authorization`: `Bearer <ACCESS_TOKEN>`
 
 #### Body
-```json
+```javascript
 {
-    "text": "new comment"
+    "text": String
 }
 ```
 
 ### Response
 * `Status: 201`
+
+#### Header
+* `Content-Type: "application/json"`
+
+#### Body
+```javascript
+{
+    "_id": String,
+    "text": String,
+    "user": {
+        "id": Integer,
+        "username": String,
+        "display_name": String,
+        "profile_picture": String // path to profile picture
+    },
+    "createdAt": Date,
+    "updatedAt": Date
+}
+```
 
 ---
 
@@ -69,6 +98,25 @@ Edit comment on post
 
 ### Response
 * `Status: 200`
+
+#### Header
+* `Content-Type: "application/json"`
+
+#### Body
+```javascript
+{
+    "_id": String,
+    "text": String,
+    "user": {
+        "id": Integer,
+        "username": String,
+        "display_name": String,
+        "profile_picture": String // path to profile picture
+    },
+    "createdAt": Date,
+    "updatedAt": Date
+}
+```
 
 ---
 

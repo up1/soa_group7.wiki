@@ -4,71 +4,75 @@ View post feed.
 ### `GET /posts`
 
 #### Header
-* `Content-Type`: `"application/json"`
-* `Accept`: `"application/json"`
 * `Authorization`: `Bearer <ACCESS_TOKEN>`
 
-#### Body
-```json
-{
-    "limit": 20,
-    "next": 20
-}
-```
+#### Query Parameters
+* `?page=Integer` current page (start at 0)
+* `?size=Integer` limit fetch post count
+* `?offset=Integer` offset start to fetch post
 
 ### Response
 * `Status: 200`
 
 #### Header
-* `Content-Type: "application/json;charset=UTF-8"`
+* `Content-Type: "application/json"`
 
 #### Body
-```json
+```javascript
 {
-  "posts":[
-    {
-      "id": 1,
-      "type": "image",
-      "comments": 4,
-      "caption": "post caption",
-      "reactions": 2,
-      "created_time": 1279340983,
-      "image": {
-          "url": "path/to/picture",
-          "width": 612,
-          "height": 612
-      },
-      "user": {
-          "id": 2,
-          "profile_picture": "path/to/picture",
-          "display_name": "aaa"
-      }
-    },
-    {
-      "id": 2,
-      "type": "video",
-      "comments": 0,
-      "caption": "post caption",
-      "reactions": 3,
-      "created_time": 1279340683,
-      "video":{
-          "url": "path/to/video",
-          "length": 12345678,
-          "width": 612,
-          "height": 612,
-          "thunbnail": {
-              "url": "path/to/picture",
-              "width": 612,
-              "height": 612
-          }
-      },
-      "user":{
-          "id": 2,
-          "profile_picture": "path/to/picture",
-          "display_name": "aaa"
-      }
-    }
-  ]
+    "content": [
+        {
+            "id": Integer,
+            "type": "(image|video)",
+            "media": String, // path to media (image or video)
+            "caption": String,
+            "created_time": Date,
+            "user": {
+                "id": Integer,
+                "username": String,
+                "display_name": String,
+                "profile_picture": String // path to profile picture
+            }
+            "comments": {
+                "content": [
+                    {
+                        "_id": String,
+                        "text": String,
+                        "user": {
+                            "id": Integer,
+                            "username": String,
+                            "display_name": String,
+                            "profile_picture": String // path to profile picture
+                        },
+                        "createdAt": Date,
+                        "updatedAt": Date
+                    },
+                    ...
+                ],
+                "first": Boolean, // is first page
+                "last": Boolean, // is last page
+                "totalPages": Integer, // total page
+                "totalElements": Integer, // total elements
+                "size": Integer, // request size
+                "number": Integer, // request page
+                "numberOfElements": Integer // returned count
+            }
+            "reactions": {
+                "like": Integer,
+                "haha": Integer,
+                "type": Integer,
+                ...
+            },
+        },
+        ...
+    ],
+    "first": Boolean, // is first page
+    "last": Boolean, // is last page
+    "totalPages": Integer, // total page
+    "totalElements": Integer, // total elements
+    "size": Integer, // request size
+    "number": Integer, // request page
+    "numberOfElements": Integer // returned count
 }
 ```
 
@@ -84,18 +88,66 @@ Create new post
 * `Authorization`: `Bearer <ACCESS_TOKEN>`
 
 #### Body
-```json
+```javascript
 {
-    "type": "image",
-    "caption": "post caption",
-    "created_time": 1279340983,
-    "data": "path/to/media"
+    "type": "(image|video)",
+    "caption": String,
+    "media": File, // as base64 (images/png,jpeg,gif, video/...)
 }
 ```
-`data` Contain the path to image or video (media).
 
 ### Response
 * `Status: 201`
+
+#### Header
+* `Content-Type: "application/json"`
+
+### Body
+```javascript
+{
+    "id": Integer,
+    "type": "(image|video)",
+    "media": String, // path to media (image or video)
+    "caption": String,
+    "created_time": Date,
+    "user": {
+        "id": Integer,
+        "username": String,
+        "display_name": String,
+        "profile_picture": String // path to profile picture
+    }
+    "comments": {
+        "content": [
+            {
+                "_id": String,
+                "text": String,
+                "user": {
+                    "id": Integer,
+                    "username": String,
+                    "display_name": String,
+                    "profile_picture": String // path to profile picture
+                },
+                "createdAt": Date,
+                "updatedAt": Date
+            },
+            ...
+        ],
+        "first": Boolean, // is first page
+        "last": Boolean, // is last page
+        "totalPages": Integer, // total page
+        "totalElements": Integer, // total elements
+        "size": Integer, // request size
+        "number": Integer, // request page
+        "numberOfElements": Integer // returned count
+    }
+    "reactions": {
+        "like": Integer,
+        "haha": Integer,
+        "type": Integer,
+        ...
+    },
+}
+```
 
 ---
 
@@ -104,34 +156,56 @@ View post detail.
 
 ### `GET /posts/{id}`
 
-#### Header
-* `Accept`: `"application/json"`
-
 ### Response
 * `Status: 200`
 
 #### Header
-* `Content-Type: "application/json;charset=UTF-8"`
+* `Content-Type: "application/json"`
 
 #### Body
-```json
+```javascript
 {
-    "id": 1,
-    "type": "image",
-    "comments": 4,
-    "caption": "post caption",
-    "reactions": 2,
-    "created_time": 1279340983,
-    "image": {
-        "url": "path/to/picture",
-        "width": 612,
-        "height": 612
-    },
-    "user":{
-        "id": 2,
-        "profile_picture": "path/to/picture",
-        "display_name": "aaa"
+    "id": Integer,
+    "type": "(image|video)",
+    "media": String, // path to media (image or video)
+    "caption": String,
+    "created_time": Date,
+    "user": {
+        "id": Integer,
+        "username": String,
+        "display_name": String,
+        "profile_picture": String // path to profile picture
     }
+    "comments": {
+        "content": [
+            {
+                "_id": String,
+                "text": String,
+                "user": {
+                    "id": Integer,
+                    "username": String,
+                    "display_name": String,
+                    "profile_picture": String // path to profile picture
+                },
+                "createdAt": Date,
+                "updatedAt": Date
+            },
+            ...
+        ],
+        "first": Boolean, // is first page
+        "last": Boolean, // is last page
+        "totalPages": Integer, // total page
+        "totalElements": Integer, // total elements
+        "size": Integer, // request size
+        "number": Integer, // request page
+        "numberOfElements": Integer // returned count
+    }
+    "reactions": {
+        "like": Integer,
+        "haha": Integer,
+        "type": Integer,
+        ...
+    },
 }
 ```
 
@@ -155,6 +229,56 @@ Update post caption.
 
 ### Response
 * `Status: 200`
+
+#### Header
+* `Content-Type: "application/json"`
+
+#### Body
+```javascript
+{
+    "id": Integer,
+    "type": "(image|video)",
+    "media": String, // path to media (image or video)
+    "caption": String,
+    "created_time": Date,
+    "user": {
+        "id": Integer,
+        "username": String,
+        "display_name": String,
+        "profile_picture": String // path to profile picture
+    }
+    "comments": {
+        "content": [
+            {
+                "_id": String,
+                "text": String,
+                "user": {
+                    "id": Integer,
+                    "username": String,
+                    "display_name": String,
+                    "profile_picture": String // path to profile picture
+                },
+                "createdAt": Date,
+                "updatedAt": Date
+            },
+            ...
+        ],
+        "first": Boolean, // is first page
+        "last": Boolean, // is last page
+        "totalPages": Integer, // total page
+        "totalElements": Integer, // total elements
+        "size": Integer, // request size
+        "number": Integer, // request page
+        "numberOfElements": Integer // returned count
+    }
+    "reactions": {
+        "like": Integer,
+        "haha": Integer,
+        "type": Integer,
+        ...
+    },
+}
+```
 
 ---
 

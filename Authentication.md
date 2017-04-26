@@ -5,13 +5,12 @@ Login with `email` and `password`
 
 #### Header
 * `Content-Type`: `"application/json"`
-* `Accept`: `"application/json"`
 
 #### Body
-```json
+```javascript
 {
-    "email": "oh.look@it.go",
-    "password": "123456"
+    "username": String,
+    "password": String
 }
 ```
 
@@ -19,22 +18,22 @@ Login with `email` and `password`
 * `Status: 200`
 
 #### Header
-* `Content-Type: "application/json;charset=UTF-8"`
+* `Content-Type: "application/json"`
 
 #### Body
-```json
+```javascript
 {
-    "access_token": "JWT_TOKEN",
+    "access_token": String, // JWT_TOKEN
     "user": {
-        "id": 1,
-        "full_name": "first last",
-        "bio": "my bio",
-        "profile_picture": "path/to/picture",
-        "display_name": "mynickname",
-        "counts": {
-            "follows": 420,
-            "followed_by": 3410
-        }
+        "id": Integer,
+        "display_name": String,
+        "profile_picture": String, // path to profile picture
+        "full_name": String,
+        "bio": String,
+        "role": "(ADMIN|USER)"
+        "follows": String,
+        "followed_by": String,
+        "post_count": String,
     }
 }
 ```

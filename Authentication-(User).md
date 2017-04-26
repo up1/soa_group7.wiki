@@ -5,22 +5,37 @@ Register a new user (include profile in body)
 
 #### Header
 * `Content-Type`: `"application/json"`
-* `Accept`: `"application/json"`
 
 #### Body
-```json
+```javascript
 {
-    "email": "oh.look@it.go",
-    "password": "123456",
-    "full_name": "test test",
-    "bio": "",
-    "profile_picture": "path/to/picture",
-    "display_name": "test"
+    "username": String,
+    "password": String,
+    "display_name": String
+    "full_name": String,
+    "bio": String, // OPTIONAL
+    "profile_picture": File // OPTIONAL, as base64 (images/png,jpeg,gif)
 }
 ```
 
 ### Response
 * `Status: 201`
+
+#### Body
+```javascript
+{
+    "id": Integer,
+    "username": String,
+    "display_name": String,
+    "profile_picture": String, // path to profile picture
+    "full_name": String,
+    "bio": String,
+    "role": "(ADMIN|USER)"
+    "follows": Integer,
+    "followed_by": Integer,
+    "post_count": Integer
+}
+```
 
 ---
 
@@ -30,27 +45,27 @@ Get information about the owner of the `access_token`.
 ### `GET /users/self`
 
 #### Header
-* `Accept`: `"application/json"`
 * `Authorization`: `Bearer <ACCESS_TOKEN>`
 
 ### Response
 * `Status: 200`
 
 #### Header
-* `Content-Type: "application/json;charset=UTF-8"`
+* `Content-Type: "application/json"`
 
 #### Body
-```json
+```javascript
 {
-    "id": 1,
-    "full_name": "first last",
-    "bio": "my bio",
-    "profile_picture": "path/to/picture",
-    "display_name": "mynickname",
-    "follows": 420,
-    "followed_by": 3410,
-    "post_count": 5,
-    "role" : "USER"
+    "id": Integer,
+    "username": String,
+    "display_name": String,
+    "profile_picture": String, // path to profile picture
+    "full_name": String,
+    "bio": String,
+    "role": "(ADMIN|USER)"
+    "follows": Integer,
+    "followed_by": Integer,
+    "post_count": Integer
 }
 ```
 
@@ -66,17 +81,36 @@ Edit information about the owner of the `access_token`.
 * `Authorization`: `Bearer <ACCESS_TOKEN>`
 
 #### Body
-```json
+```javascript
 {
-    "full_name": "test test",
-    "bio": "",
-    "profile_picture": "",
-    "display_name": "test"
+    "display_name": String
+    "full_name": String,
+    "bio": String,
+    "profile_picture": String // as base64 (images/png,jpeg,gif)
 }
 ```
 
 ### Response
 * `Status: 200`
+
+#### Header
+* `Content-Type: "application/json"`
+
+#### Body
+```javascript
+{
+    "id": Integer,
+    "username": String,
+    "display_name": String,
+    "profile_picture": String, // path to profile picture
+    "full_name": String,
+    "bio": String,
+    "role": "(ADMIN|USER)"
+    "follows": Integer,
+    "followed_by": Integer,
+    "post_count": Integer
+}
+```
 
 ---
 
@@ -86,26 +120,27 @@ Get information about a user.
 ### `GET /users/{id}`
 
 #### Header
-* `Accept`: `"application/json"`
 * `Authorization`: `Bearer <ACCESS_TOKEN>`
 
 ### Response
 * `Status: 200`
 
 #### header
-* `Content-Type: "application/json;charset=UTF-8"`
+* `Content-Type: "application/json"`
 
 #### Body
-```json
+```javascript
 {
-    "id": 1,
-    "full_name": "first last",
-    "bio": "my bio",
-    "profile_picture": "path/to/picture",
-    "display_name": "mynickname",
-    "follows": 420,
-    "followed_by": 3410,
-    "post_count": 5
+    "id": Integer,
+    "username": String,
+    "display_name": String,
+    "profile_picture": String, // path to profile picture
+    "full_name": String,
+    "bio": String,
+    "role": "(ADMIN|USER)"
+    "follows": Integer,
+    "followed_by": Integer,
+    "post_count": Integer
 }
 ```
 
@@ -117,7 +152,6 @@ Get a list of users matching the query name.
 ### `GET /users/search`
 
 #### Header
-* `Accept`: `"application/json"`
 * `Authorization`: `Bearer <ACCESS_TOKEN>`
 
 #### Query Parameters
@@ -127,22 +161,23 @@ Get a list of users matching the query name.
 * `Status: 200`
 
 #### Header
-* `Content-Type: "application/json;charset=UTF-8"`
+* `Content-Type: "application/json"`
 
 #### Body
-```json
-{
-    "users": [
-        {
-            "id": 1,
-            "profile_picture": "path/to/picture",
-            "display_name": "mynickname"
-        },
-        {
-            "id": 2,
-            "profile_picture": "path/to/picture",
-            "display_name": "mynickname"
-        }
-    ]
-}
+```javascript
+[
+    {
+        "id": Integer,
+        "username": String,
+        "display_name": String,
+        "profile_picture": String, // path to profile picture
+        "full_name": String,
+        "bio": String,
+        "role": "(ADMIN|USER)"
+        "follows": Integer,
+        "followed_by": Integer,
+        "post_count": Integer
+    },
+    ...
+]
 ```
