@@ -35,13 +35,8 @@ Get the list of users of {id} user follows.
 ### `POST /users/{id}/follows`
 
 #### Header
+* `Content-Type: "application/json"`
 * `Accept`: `"application/json"`
-
-### Response
-* `Status: 200`
-
-#### Header
-* `Content-Type: "application/json;charset=UTF-8"`
 
 #### Body
 ```json
