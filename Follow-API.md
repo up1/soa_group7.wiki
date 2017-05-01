@@ -42,7 +42,6 @@ Get the list of users of {id} user follows.
 
 #### Header
 * `Content-Type: "application/json;charset=UTF-8"`
-* `Accept: "application/json"`
 
 #### Body
 ```json
