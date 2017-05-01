@@ -117,3 +117,18 @@
   }
 }
 ```
+
+### Follows
+
+```javascript
+{
+  "follower": [
+    1,
+    3
+  ],
+  "following": [
+    2,
+    3
+  ]
+}
+```
